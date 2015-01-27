@@ -95,3 +95,9 @@ The string to trim.
 **Returns:**
 
 The string without leading and trailing slashes.
+
+## `$.getUrlVersion()`
+Get the version of the URL plugin installed.
+
+**Returns:**
+String containing the version, ex.: "1.0.0"
