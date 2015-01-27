@@ -1,0 +1,1 @@
+jQuery URL plugin is developed by (Michael Søby Andersen)[http://megha.it/om/michael-soeby-andersen/] for (Megha-IT)[http://megha.it/]
